@@ -1,0 +1,2 @@
+pip install langchain
+pip install unstructured libmagic python-magic python-magic-bin

@@ -1,0 +1,6 @@
+while True:
+try:
+orderid = kite.place_order()
+break
+except Exception as e
+print(e)
